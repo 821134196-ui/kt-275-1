@@ -1,0 +1,16 @@
+{
+  "name": "volunteer-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend/volunteer",
+    "frontend/organization"
+  ],
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:volunteer": "npm --prefix frontend/volunteer run dev",
+    "dev:org": "npm --prefix frontend/organization run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend/volunteer run build && npm --prefix frontend/organization run build"
+  }
+}

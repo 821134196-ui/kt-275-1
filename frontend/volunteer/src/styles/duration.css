@@ -1,0 +1,132 @@
+.duration-page {
+  min-height: 100vh;
+}
+
+.back-btn {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  color: white;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.duration-summary {
+  padding: 24px;
+  margin-top: -40px;
+  margin-bottom: 20px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.summary-item {
+  text-align: center;
+}
+
+.summary-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.summary-value.confirmed {
+  color: var(--success);
+}
+
+.summary-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.duration-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+}
+
+.duration-tab {
+  padding: 8px 16px;
+  background: white;
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.duration-tab.active {
+  background: var(--gradient-primary);
+  color: white;
+}
+
+.duration-list {
+  padding-bottom: 20px;
+}
+
+.duration-item {
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.duration-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.duration-title {
+  font-size: 15px;
+  font-weight: 600;
+  flex: 1;
+  line-height: 1.4;
+}
+
+.duration-item-meta {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.duration-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.duration-time {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.duration-date {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.duration-actions {
+  margin-top: 8px;
+  text-align: right;
+}
+
+.dispute-info {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
